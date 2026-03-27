@@ -1,0 +1,18 @@
+# Python 运行产生的缓存文件 (绝不能传，传了显得极其不专业)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook 的缓存
+.ipynb_checkpoints/
+
+# Mac 系统的恶心隐藏文件 (如果你用 Mac 的话)
+.DS_Store
+
+# 虚拟环境文件夹 (如果有的话)
+venv/
+env/
+
+# 编辑器配置缓存 (VSCode, PyCharm 等)
+.vscode/
+.idea/
